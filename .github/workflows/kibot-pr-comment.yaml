@@ -16,4 +16,4 @@ jobs:
     if: github.event.workflow_run.event == 'pull_request' && github.event.workflow_run.conclusion != 'cancelled'
     runs-on: ubuntu-latest
     steps:
-      - uses: xtech/kicad-diff-action/comment@5dd6f02dacebcc16a2ae77be12b168d2cec3cba8
+      - uses: xtech/kicad-diff-action/comment@main

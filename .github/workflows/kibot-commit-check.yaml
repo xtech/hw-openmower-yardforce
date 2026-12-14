@@ -35,7 +35,7 @@ jobs:
         with:
           fetch-depth: 2
           persist-credentials: false
-      - uses: xtech/kicad-diff-action@5dd6f02dacebcc16a2ae77be12b168d2cec3cba8
+      - uses: xtech/kicad-diff-action@main
         with:
           board: hw-openmower-yardforce
           bom-config: .kibot.yaml
